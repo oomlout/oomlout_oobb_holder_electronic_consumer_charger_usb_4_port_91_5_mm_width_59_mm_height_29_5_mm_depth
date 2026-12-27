@@ -1,5 +1,19 @@
 # RAVPower RP-PC024 four-port USB charger holder
 
+<!-- workshop:start -->
+Hold an RP-PC024 charger with both ends accessible. Choose the straps by the actual case height.
+
+[Example design](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/) · [Print project](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/working.3mf) · [Print layout](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/3dpr.stl) · [Offline guide](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a four-port charger cradle](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The 25 mm case sits below two straps. The two USB leads show the plug clearance at the output end.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Measure the height at the thickest point. The 25 mm and 29.5 mm cases have different clearances.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Hardware references](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/working.yaml) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 **Measure the unplugged charger before choosing a plate.** The [RAVPower guide](https://www.ravpower.jp/wp-content/uploads/2020/09/JPRP-PC024.pdf) and the [original project](scad.py) give different dimensions. Measure along the long side, across the USB face and then through the thickness. Use the mounting template to check the outline and thickness at actual size. If neither row matches, check the design before printing.
 
 | Case, length × width × thickness | Plate | M3 socket screws | Source |

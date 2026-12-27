@@ -1,5 +1,9 @@
 # RP-PC024 holder for 25 mm case
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Project](../../readme.md) · [Assembly PDF](assembly/assembly_instructions.pdf) · [Save offline viewer](https://github.com/oomlout/oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth/raw/main/parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/assembly/assembly_instructions.html) · [Inventory](assembly/parts.csv)
 
 **Measure the unplugged charger before printing.** The [RP-PC024 guide](https://www.ravpower.jp/wp-content/uploads/2020/09/JPRP-PC024.pdf) lists 90 × 59 × 25 mm. Check the length, width and thickness in that order. The seat and straps provide 90.5 × 59.5 × 25.5 mm of space.

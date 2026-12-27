@@ -1,5 +1,9 @@
 # RP-PC024 holder for 29.5 mm case
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Project](../../readme.md) · [Assembly PDF](assembly/assembly_instructions.pdf) · [Save offline viewer](https://github.com/oomlout/oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth/raw/main/parts/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height/assembly/assembly_instructions.html) · [Inventory](assembly/parts.csv)
 
 **Measure the unplugged charger before printing.** The [original design](https://github.com/oomlout/oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth/blob/main/scad.py) assumes 91.5 × 59 × 29.5 mm. The RP-PC024 manual describes a thinner case. Check the length, width and thickness in that order. The seat and straps provide 92 × 59.5 × 30 mm of space.
