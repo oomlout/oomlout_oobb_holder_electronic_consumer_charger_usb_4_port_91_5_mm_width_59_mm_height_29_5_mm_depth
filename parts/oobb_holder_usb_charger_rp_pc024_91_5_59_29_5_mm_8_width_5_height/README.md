@@ -1,7 +1,7 @@
 # RP-PC024 holder for 29.5 mm case
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth/parts/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->

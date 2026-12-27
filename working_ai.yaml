@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth/
   title: RAVPower RP-PC024 four-port USB charger holder
   featured: oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height
   purpose: Hold an RP-PC024 charger with both ends accessible. Choose the straps by the actual case height.

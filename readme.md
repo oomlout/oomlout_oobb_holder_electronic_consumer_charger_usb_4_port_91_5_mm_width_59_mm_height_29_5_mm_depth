@@ -3,7 +3,7 @@
 <!-- workshop:start -->
 Hold an RP-PC024 charger with both ends accessible. Choose the straps by the actual case height.
 
-[Example design](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/) · [Print project](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/working.3mf) · [Print layout](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/3dpr.stl) · [Offline guide](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/) · [Print project](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/working.3mf) · [Print layout](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth/parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![a four-port charger cradle](showcase/in-use.jpg)](showcase/workshop.blend)
 
