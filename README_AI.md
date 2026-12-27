@@ -47,13 +47,17 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the selected seat depth, strap gap and clearance for both the power inlet and all four USB plugs. Leave ventilation space.
+**Check the result** — Check the selected seat depth, strap gap and clearance for both the power inlet and all four USB plugs. Leave ventilation space. Measure the height at the thickest point. The 25 mm and 29.5 mm cases have different clearances.
 
 [Layout SCAD](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/3dpr.scad) · [Layout STL](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/3dpr.stl) · [Printer project](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/working.3mf) · [Plate assignments](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/plates.yaml) · [Assembly PDF](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/assembly/assembly_instructions.pdf) · [First of 3 indexed pieces](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 Use the [25 mm case definition](config/part_details/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/working.yaml) or the [29.5 mm case definition](config/part_details/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height/working.yaml). Each lists the base, USB end strap and power end strap separately. Within one set the two straps are interchangeable. Keep the taxonomy and directory aligned and update the measurements and selection table together.

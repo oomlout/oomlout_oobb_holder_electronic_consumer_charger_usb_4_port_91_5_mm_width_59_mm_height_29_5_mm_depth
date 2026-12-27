@@ -47,7 +47,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the selected seat depth, strap gap and clearance for both the power inlet and all four USB plugs. Leave ventilation space.
+**Check the result** — Check the selected seat depth, strap gap and clearance for both the power inlet and all four USB plugs. Leave ventilation space. Measure the height at the thickest point. The 25 mm and 29.5 mm cases have different clearances.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 3 indexed pieces](part_1/)
 <!-- workshop:end -->

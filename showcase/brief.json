@@ -1,44 +1,6 @@
 {
   "home": "readme.md",
-  "id": "oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height",
-  "example": "a four-port charger cradle",
-  "purpose": "Hold an RP-PC024 charger with both ends accessible. Choose the straps by the actual case height.",
-  "caption": "The 25 mm case sits below two straps. The two USB leads show the plug clearance at the output end.",
-  "check": "Measure the height at the thickest point. The 25 mm and 29.5 mm cases have different clearances.",
-  "verify": "Check the selected seat depth, strap gap and clearance for both the power inlet and all four USB plugs. Leave ventilation space.",
-  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
-  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
-  "photo": "",
-  "photo_path": null,
-  "links": [
-    [
-      "parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/",
-      "Example design"
-    ],
-    [
-      "parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/working.3mf",
-      "Print project"
-    ],
-    [
-      "parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/3dpr.stl",
-      "Print layout"
-    ],
-    [
-      "parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/assembly/assembly_instructions.html",
-      "Offline guide"
-    ],
-    [
-      "parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/assembly/assembly_instructions.pdf",
-      "Assembly PDF"
-    ],
-    [
-      "navigation_oobb/",
-      "Browse sizes"
-    ]
-  ],
   "mode": "design",
-  "image": "showcase/in-use.jpg",
-  "scene": "showcase/workshop.blend",
   "render": [
     "blender",
     "-b",
@@ -51,7 +13,6 @@
     "-P",
     "showcase/studio.py"
   ],
-  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Hardware references](parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/working.yaml) · AI-generated CAD illustration. Check physical fit before use.",
   "extra": [],
   "exclude": []
 }
