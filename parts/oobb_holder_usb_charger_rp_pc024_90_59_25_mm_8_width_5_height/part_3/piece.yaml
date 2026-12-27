@@ -1,0 +1,19 @@
+parent: oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height
+index: 3
+role: power
+name: Power end strap
+folder: part_3
+step: 3
+links:
+  a: https://oom.lt/a/5i8s1u_3
+  bip: https://oom.lt/bip/minor_auto_grocery_clutch_3
+  md5: https://oom.lt/md5/8d21f1_3
+  oomp: https://oom.lt/oomp/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height_3
+quantity: 1
+plate: 1
+filament: 1
+assembly: true
+usage: Print feet up. This matches the other strap. Fit at X = -22.5 mm.
+png_sha256: 5740202cda25efc307d37ed632d26048496e3173221498a871af16d641683b2c
+stl_sha256: b64b1fb92d932d8f20cf7b960cf3532d20eb6b133628a9196ee47cc3e573a7cc
+scad_sha256: 0dc9445feeda5e25364f26f0373a00519e5ebb21cb21628aa5de585bfb2b1a8f

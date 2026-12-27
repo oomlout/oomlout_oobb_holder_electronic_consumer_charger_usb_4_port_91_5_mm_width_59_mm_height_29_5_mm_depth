@@ -1,0 +1,19 @@
+parent: oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+index: 1
+role: base
+name: Base plate
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/4mmb7a_1
+  bip: https://oom.lt/bip/isolate_vicious_sure_claim_1
+  md5: https://oom.lt/md5/769e73_1
+  oomp: https://oom.lt/oomp/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height_1
+quantity: 1
+plate: 1
+filament: 1
+assembly: true
+usage: Print with hex pockets down and the recessed seat facing up.
+png_sha256: 07e2c4c4665425a901f886604f8e15aa4e3070108e0248ab19fc20d2519317d9
+stl_sha256: 8ca4a395d7044cc73516064a3cb1be1cec4a1443e493a410e8c4b222521ea63e
+scad_sha256: f8aca866a08094b0ea8faffa04962fce43cc81c78b9fbd3103126c6da9cad3f2

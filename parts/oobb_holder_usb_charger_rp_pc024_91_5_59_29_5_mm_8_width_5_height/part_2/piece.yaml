@@ -1,0 +1,19 @@
+parent: oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+index: 2
+role: usb
+name: USB end strap
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/4mmb7a_2
+  bip: https://oom.lt/bip/isolate_vicious_sure_claim_2
+  md5: https://oom.lt/md5/769e73_2
+  oomp: https://oom.lt/oomp/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height_2
+quantity: 1
+plate: 1
+filament: 1
+assembly: true
+usage: Print feet up with the broad outer face on the bed. Fit at X = +22.5 mm.
+png_sha256: a3c610fa21300889d47b2d426c5a8782a2b49aa299bdd3e8cd13732b64518e5e
+stl_sha256: a9c158c8a4db687217fdf992733731d7a6a1d5956234d39d0e2d95a941be7c3b
+scad_sha256: 88e4f736493c865df8f9733bd6f11e3256a43bceaa3d4c7e7fac31850094deb6

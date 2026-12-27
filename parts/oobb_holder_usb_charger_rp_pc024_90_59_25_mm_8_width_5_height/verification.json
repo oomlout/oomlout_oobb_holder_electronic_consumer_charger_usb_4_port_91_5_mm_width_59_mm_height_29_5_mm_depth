@@ -1,0 +1,28 @@
+{
+  "case_mm": [
+    90,
+    59,
+    25
+  ],
+  "opening_mm": [
+    90.5,
+    59.5,
+    25.5
+  ],
+  "length_margin_mm": 0.5,
+  "width_margin_mm": 0.5,
+  "height_margin_mm": 0.5,
+  "support_pitch_mm": [
+    105.0,
+    45.0
+  ],
+  "strap_x_mm": [
+    22.5,
+    -22.5
+  ],
+  "pairs_checked": 62,
+  "maximum_collision_mm3": 0.0,
+  "excluded": "Four mating screw and nut pairs use smooth display meshes.",
+  "model": "Solid rectangular case envelope. Plugs and cable routing require a physical check.",
+  "tested_physically": false
+}

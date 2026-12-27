@@ -1,0 +1,68 @@
+[
+  {
+    "parent": "oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height",
+    "index": 1,
+    "role": "base",
+    "name": "Base plate",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/5i8s1u_1",
+      "bip": "https://oom.lt/bip/minor_auto_grocery_clutch_1",
+      "md5": "https://oom.lt/md5/8d21f1_1",
+      "oomp": "https://oom.lt/oomp/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "assembly": true,
+    "usage": "Print with hex pockets down and the recessed seat facing up.",
+    "png_sha256": "dded56fd8debb4e2c53e77f9ded81ffd6f40b2a7a0ea28349a822a0249dd8d3a",
+    "stl_sha256": "2da6c3de9799caf6011f4849690498182b2a182351b56e04c41a0096555dbbfb",
+    "scad_sha256": "4fa61cc5cda2455e9e89e6b94a4b590b3669c0a741c230df5e3dcab7a4f07835"
+  },
+  {
+    "parent": "oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height",
+    "index": 2,
+    "role": "usb",
+    "name": "USB end strap",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/5i8s1u_2",
+      "bip": "https://oom.lt/bip/minor_auto_grocery_clutch_2",
+      "md5": "https://oom.lt/md5/8d21f1_2",
+      "oomp": "https://oom.lt/oomp/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "assembly": true,
+    "usage": "Print feet up with the broad outer face on the bed. Fit at X = +22.5 mm.",
+    "png_sha256": "3797f98dbc8ff9e8a7275fcb1452d572c68773119578fac1bd7827c24bbb4a2b",
+    "stl_sha256": "b64b1fb92d932d8f20cf7b960cf3532d20eb6b133628a9196ee47cc3e573a7cc",
+    "scad_sha256": "0dc9445feeda5e25364f26f0373a00519e5ebb21cb21628aa5de585bfb2b1a8f"
+  },
+  {
+    "parent": "oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height",
+    "index": 3,
+    "role": "power",
+    "name": "Power end strap",
+    "folder": "part_3",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/5i8s1u_3",
+      "bip": "https://oom.lt/bip/minor_auto_grocery_clutch_3",
+      "md5": "https://oom.lt/md5/8d21f1_3",
+      "oomp": "https://oom.lt/oomp/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height_3"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "assembly": true,
+    "usage": "Print feet up. This matches the other strap. Fit at X = -22.5 mm.",
+    "png_sha256": "5740202cda25efc307d37ed632d26048496e3173221498a871af16d641683b2c",
+    "stl_sha256": "b64b1fb92d932d8f20cf7b960cf3532d20eb6b133628a9196ee47cc3e573a7cc",
+    "scad_sha256": "0dc9445feeda5e25364f26f0373a00519e5ebb21cb21628aa5de585bfb2b1a8f"
+  }
+]

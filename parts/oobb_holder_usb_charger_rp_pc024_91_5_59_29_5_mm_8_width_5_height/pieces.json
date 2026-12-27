@@ -1,0 +1,68 @@
+[
+  {
+    "parent": "oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height",
+    "index": 1,
+    "role": "base",
+    "name": "Base plate",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/4mmb7a_1",
+      "bip": "https://oom.lt/bip/isolate_vicious_sure_claim_1",
+      "md5": "https://oom.lt/md5/769e73_1",
+      "oomp": "https://oom.lt/oomp/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "assembly": true,
+    "usage": "Print with hex pockets down and the recessed seat facing up.",
+    "png_sha256": "07e2c4c4665425a901f886604f8e15aa4e3070108e0248ab19fc20d2519317d9",
+    "stl_sha256": "8ca4a395d7044cc73516064a3cb1be1cec4a1443e493a410e8c4b222521ea63e",
+    "scad_sha256": "f8aca866a08094b0ea8faffa04962fce43cc81c78b9fbd3103126c6da9cad3f2"
+  },
+  {
+    "parent": "oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height",
+    "index": 2,
+    "role": "usb",
+    "name": "USB end strap",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/4mmb7a_2",
+      "bip": "https://oom.lt/bip/isolate_vicious_sure_claim_2",
+      "md5": "https://oom.lt/md5/769e73_2",
+      "oomp": "https://oom.lt/oomp/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "assembly": true,
+    "usage": "Print feet up with the broad outer face on the bed. Fit at X = +22.5 mm.",
+    "png_sha256": "a3c610fa21300889d47b2d426c5a8782a2b49aa299bdd3e8cd13732b64518e5e",
+    "stl_sha256": "a9c158c8a4db687217fdf992733731d7a6a1d5956234d39d0e2d95a941be7c3b",
+    "scad_sha256": "88e4f736493c865df8f9733bd6f11e3256a43bceaa3d4c7e7fac31850094deb6"
+  },
+  {
+    "parent": "oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height",
+    "index": 3,
+    "role": "power",
+    "name": "Power end strap",
+    "folder": "part_3",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/4mmb7a_3",
+      "bip": "https://oom.lt/bip/isolate_vicious_sure_claim_3",
+      "md5": "https://oom.lt/md5/769e73_3",
+      "oomp": "https://oom.lt/oomp/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height_3"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "assembly": true,
+    "usage": "Print feet up. This matches the other strap. Fit at X = -22.5 mm.",
+    "png_sha256": "b76e294bff16e85751054595a3680bf176d3cd403781e701fdab986ec6df3f02",
+    "stl_sha256": "a9c158c8a4db687217fdf992733731d7a6a1d5956234d39d0e2d95a941be7c3b",
+    "scad_sha256": "88e4f736493c865df8f9733bd6f11e3256a43bceaa3d4c7e7fac31850094deb6"
+  }
+]

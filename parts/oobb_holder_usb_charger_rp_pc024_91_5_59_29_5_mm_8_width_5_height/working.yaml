@@ -1,0 +1,315 @@
+bip_39_2_word_array:
+- isolate
+- vicious
+bip_39_2_word_no_space: isolatevicious
+bip_39_2_word_space: isolate vicious
+bip_39_2_word_underscore: isolate_vicious
+bip_39_3_word_array:
+- isolate
+- vicious
+- sure
+bip_39_3_word_no_space: isolatevicioussure
+bip_39_3_word_space: isolate vicious sure
+bip_39_3_word_underscore: isolate_vicious_sure
+bip_39_4_word_array:
+- isolate
+- vicious
+- sure
+- claim
+bip_39_4_word_no_space: isolatevicioussureclaim
+bip_39_4_word_space: isolate vicious sure claim
+bip_39_4_word_underscore: isolate_vicious_sure_claim
+bip_39_full_array:
+- isolate
+- vicious
+- sure
+- claim
+- ski
+- electric
+- cargo
+- bounce
+- man
+- 'off'
+- rude
+- smoke
+bip_39_full_no_space: isolatevicioussureclaimskielectriccargobouncemanoffrudesmoke
+bip_39_full_space: isolate vicious sure claim ski electric cargo bounce man off rude
+    smoke
+bip_39_full_underscore: isolate_vicious_sure_claim_ski_electric_cargo_bounce_man_off_rude_smoke
+directory: parts/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+id: oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+id_no_class: oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+id_no_size: oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+id_no_type: oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+link_github: https://github.com/oomlout/oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth/tree/main/parts/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+link_main: https://github.com/oomlout/oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth/tree/main/parts/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+link_redirect: https://github.com/oomlout/oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth/tree/main/parts/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+md5: 769e736814dca48ec8a8d386d32af3e6
+md5_10: 769e736814
+md5_10_upper: 769E736814
+md5_5: 769e7
+md5_5_upper: 769E7
+md5_6: 769e73
+md5_6_alpha: 4mmb7a
+md5_6_alpha_legacy: 4mmb7
+md5_6_alpha_upper: 4MMB7A
+md5_6_upper: 769E73
+name: Oobb Holder Usb Charger Rp Pc024 91 5 59 29 5 Mm 8 Width 5 Height
+name_no_class: Oobb Holder Usb Charger Rp Pc024 91 5 59 29 5 Mm 8 Width 5 Height
+name_no_size: Oobb Holder Usb Charger Rp Pc024 91 5 59 29 5 Mm 8 Width 5 Height
+name_no_type: Oobb Holder Usb Charger Rp Pc024 91 5 59 29 5 Mm 8 Width 5 Height
+name_proper: RP-PC024 holder for 29.5 mm case
+name_space: oobb holder usb charger rp pc024 91 5 59 29 5 mm 8 width 5 height
+name_upper: OOBB HOLDER USB CHARGER RP PC024 91 5 59 29 5 MM 8 WIDTH 5 HEIGHT
+oobb_details:
+    archive: scad_output/holder_8_width_5_height_33_mm_depth/3dpr.stl
+    auxiliary_rows:
+    - -30
+    - -15
+    - 0
+    - 15
+    - 30
+    base_depth: 5
+    bore_radius: 1.8
+    bridge_layer: 0.3
+    clear_height: 30.0
+    clear_length: 92.0
+    clear_width: 59.5
+    corner_radius: 5
+    depth: 36.5
+    details:
+    - Measure first. Use this set only for a 91.5 x 59 x 29.5 mm case.
+    - 'Seat and strap opening: 92.0 x 59.5 x 30.0 mm. The strap screws are M3 x 30
+        mm.'
+    - Keep the charger intact. Check that no fastener touches its case and no cable
+        is trapped.
+    - Choose flush support fixings for the mounting surface. The M3 screws only attach
+        the straps.
+    device_mm:
+    - 91.5
+    - 59
+    - 29.5
+    hardware:
+        charger:
+            id: ravpower_rp_pc024_91_5_59_29_5_mm
+            identity_source: https://github.com/oomlout/oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth/blob/main/scad.py
+            name: Charger / 29.5 mm
+            quantity: 1
+            reference_code: 29.5 mm
+            reference_prefix: 'RP-PC024 / '
+        nut:
+            file: source_file/hardware/nut.glb
+            id: hardware_nut_m3
+            identity_source: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
+            name: M3 hex nut
+            quantity: 4
+            sha256: 7a40e6c0fa302c1c32f53b57d4e5a3c189cd1f3d0ac011b61827077558fcfdf9
+        screw:
+            file: source_file/hardware/screw_30.glb
+            id: hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length
+            identity_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length
+            name: M3 x 30 mm socket cap
+            quantity: 4
+            sha256: 7057ec6e859da81fb6c5445d87aec4718a841061808ea9425b2379141ad98474
+    head_radius: 3
+    height: 5
+    join_y: 33.25
+    manual_size: false
+    model: RP-PC024 / 29.5 mm
+    mount_x: 52.5
+    mount_y: 22.5
+    note: Print this set for a 91.5 x 59 x 29.5 mm case. Use M3 x 30 mm screws. Keep
+        the matching straps and base together.
+    nut_depth: 2.5
+    nut_radius: 3.462
+    oobb_type: charger_holder
+    port_count: 4
+    printed_pieces:
+    -   index: 1
+        name: Base plate
+        note: Print with hex pockets down and the recessed seat facing up.
+        plate: 1
+        quantity: 1
+        role: base
+        slot: 1
+        source: part_1/3dpr
+        step: 1
+        x: 0
+    -   index: 2
+        name: USB end strap
+        note: Print feet up with the broad outer face on the bed. Fit at X = +22.5
+            mm.
+        plate: 1
+        quantity: 1
+        role: usb
+        slot: 1
+        source: part_2/3dpr
+        step: 3
+        x: 22.5
+    -   index: 3
+        name: Power end strap
+        note: Print feet up. This matches the other strap. Fit at X = -22.5 mm.
+        plate: 1
+        quantity: 1
+        role: power
+        slot: 1
+        source: part_3/3dpr
+        step: 3
+        x: -22.5
+    run_scad: true
+    run_solidcraft: false
+    screw_length: 30
+    seat_z: 3
+    small_rows:
+    - -7.5
+    - 7.5
+    steps:
+    -   action: Press the four M3 nuts into the hex pockets underneath. Keep them
+            seated and fit any support screws now.
+        add:
+        - base
+        - nut
+        title: Seat the four nuts
+    -   action: Unplug all cables. Check the case measures 91.5 x 59 x 29.5 mm. Seat
+            it flat with the USB ports facing the right end.
+        add:
+        - charger
+        title: Seat the charger
+    -   action: Place the straps over the case. Align their feet with the four bolt
+            holes. Both straps must sit flat without force.
+        add:
+        - usb
+        - power
+        title: Place both straps
+    -   action: Start four M3 x 30 mm socket screws. Tighten evenly by hand. Check
+            retention, ventilation and access to both cable ends.
+        add:
+        - screw
+        title: Fit the four screws
+    strap_width: 14
+    taxonomy:
+    - oobb
+    - holder
+    - usb_charger
+    - rp_pc024
+    - 91_5_59_29_5_mm
+    - 8_width
+    - 5_height
+    title: RP-PC024 holder for 29.5 mm case
+    width: 8
+oomp_key: oomp_oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+project_name: oomlout_oobb_holder_electronic_consumer_charger_usb_4_port_91_5_mm_width_59_mm_height_29_5_mm_depth
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: holder
+taxonomy_2_capital: Holder
+taxonomy_2_first_letter: h
+taxonomy_2_first_letter_upper: H
+taxonomy_2_length_1: h
+taxonomy_2_length_2: ho
+taxonomy_2_length_3: hol
+taxonomy_2_length_4: hold
+taxonomy_2_length_5: holde
+taxonomy_2_upper: HOLDER
+taxonomy_2_upper_length_1: H
+taxonomy_2_upper_length_2: HO
+taxonomy_2_upper_length_3: HOL
+taxonomy_2_upper_length_4: HOLD
+taxonomy_2_upper_length_5: HOLDE
+taxonomy_3: usb_charger
+taxonomy_3_capital: Usb Charger
+taxonomy_3_first_letter: u
+taxonomy_3_first_letter_upper: U
+taxonomy_3_length_1: u
+taxonomy_3_length_2: us
+taxonomy_3_length_3: usb
+taxonomy_3_length_4: usb_
+taxonomy_3_length_5: usb_c
+taxonomy_3_upper: USB_CHARGER
+taxonomy_3_upper_length_1: U
+taxonomy_3_upper_length_2: US
+taxonomy_3_upper_length_3: USB
+taxonomy_3_upper_length_4: USB_
+taxonomy_3_upper_length_5: USB_C
+taxonomy_4: rp_pc024
+taxonomy_4_capital: Rp Pc024
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rp
+taxonomy_4_length_3: rp_
+taxonomy_4_length_4: rp_p
+taxonomy_4_length_5: rp_pc
+taxonomy_4_upper: RP_PC024
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RP
+taxonomy_4_upper_length_3: RP_
+taxonomy_4_upper_length_4: RP_P
+taxonomy_4_upper_length_5: RP_PC
+taxonomy_5: 91_5_59_29_5_mm
+taxonomy_5_capital: 91.5.59.29.5 mm
+taxonomy_5_first_letter: '9'
+taxonomy_5_first_letter_upper: '9'
+taxonomy_5_length_1: '9'
+taxonomy_5_length_2: '91'
+taxonomy_5_length_3: '91_'
+taxonomy_5_length_4: '91_5'
+taxonomy_5_length_5: '91_5_'
+taxonomy_5_upper: 91_5_59_29_5_MM
+taxonomy_5_upper_length_1: '9'
+taxonomy_5_upper_length_2: '91'
+taxonomy_5_upper_length_3: '91_'
+taxonomy_5_upper_length_4: '91_5'
+taxonomy_5_upper_length_5: '91_5_'
+taxonomy_6: 8_width
+taxonomy_6_capital: 8 Width
+taxonomy_6_first_letter: '8'
+taxonomy_6_first_letter_upper: '8'
+taxonomy_6_length_1: '8'
+taxonomy_6_length_2: '8_'
+taxonomy_6_length_3: 8_w
+taxonomy_6_length_4: 8_wi
+taxonomy_6_length_5: 8_wid
+taxonomy_6_upper: 8_WIDTH
+taxonomy_6_upper_length_1: '8'
+taxonomy_6_upper_length_2: '8_'
+taxonomy_6_upper_length_3: 8_W
+taxonomy_6_upper_length_4: 8_WI
+taxonomy_6_upper_length_5: 8_WID
+taxonomy_7: 5_height
+taxonomy_7_capital: 5 Height
+taxonomy_7_first_letter: '5'
+taxonomy_7_first_letter_upper: '5'
+taxonomy_7_length_1: '5'
+taxonomy_7_length_2: '5_'
+taxonomy_7_length_3: 5_h
+taxonomy_7_length_4: 5_he
+taxonomy_7_length_5: 5_hei
+taxonomy_7_upper: 5_HEIGHT
+taxonomy_7_upper_length_1: '5'
+taxonomy_7_upper_length_2: '5_'
+taxonomy_7_upper_length_3: 5_H
+taxonomy_7_upper_length_4: 5_HE
+taxonomy_7_upper_length_5: 5_HEI
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''

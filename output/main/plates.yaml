@@ -1,0 +1,104 @@
+project: RAVPower RP-PC024 charger holders
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 2
+files:
+- file: working.3mf
+  sha256: 26ea1011dfecc7f976e99cded5f5832ba85cfa1fbe1dc730b5ddb6ebd07b2c66
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height
+    name: RP-PC024 holder for 25 mm case
+    source_stls:
+    - parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/part_1/3dpr.stl
+    - parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/part_2/3dpr.stl
+    - parts/oobb_holder_usb_charger_rp_pc024_90_59_25_mm_8_width_5_height/part_3/3dpr.stl
+    source_sha256:
+    - 2da6c3de9799caf6011f4849690498182b2a182351b56e04c41a0096555dbbfb
+    - b64b1fb92d932d8f20cf7b960cf3532d20eb6b133628a9196ee47cc3e573a7cc
+    - b64b1fb92d932d8f20cf7b960cf3532d20eb6b133628a9196ee47cc3e573a7cc
+    objects:
+    - name: Base plate
+      filament: 1
+    - name: USB end strap
+      filament: 1
+    - name: Power end strap
+      filament: 1
+    printed_pieces: 3
+    notes: Print this set for a 90 x 59 x 25 mm case. Use M3 x 25 mm screws. Keep
+      the matching straps and base together.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height
+    name: RP-PC024 holder for 29.5 mm case
+    source_stls:
+    - parts/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height/part_1/3dpr.stl
+    - parts/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height/part_2/3dpr.stl
+    - parts/oobb_holder_usb_charger_rp_pc024_91_5_59_29_5_mm_8_width_5_height/part_3/3dpr.stl
+    source_sha256:
+    - 8ca4a395d7044cc73516064a3cb1be1cec4a1443e493a410e8c4b222521ea63e
+    - a9c158c8a4db687217fdf992733731d7a6a1d5956234d39d0e2d95a941be7c3b
+    - a9c158c8a4db687217fdf992733731d7a6a1d5956234d39d0e2d95a941be7c3b
+    objects:
+    - name: Base plate
+      filament: 1
+    - name: USB end strap
+      filament: 1
+    - name: Power end strap
+      filament: 1
+    printed_pieces: 3
+    notes: Print this set for a 91.5 x 59 x 29.5 mm case. Use M3 x 30 mm screws. Keep
+      the matching straps and base together.
+makerworld:
+  design_type: Original
+  model_name: RAVPower RP-PC024 charger holders
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: RAVPower RP-PC024 charger holders · 1–2
+    description: Catalogue plates 1–2. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Measure the case first. Plate 1 takes the 25 mm thick case. Plate 2 takes
+  the 29.5 mm thick case.
+slice_validation:
+- file: working.3mf
+  sha256: 26ea1011dfecc7f976e99cded5f5832ba85cfa1fbe1dc730b5ddb6ebd07b2c66
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 3
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3443425
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 3
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3785173
+    warnings: ''
+    pause_after_mm: []
